@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "orders": [
+    {
+      "id": 100,
+      "currency": "EUR"
+    },
+    {
+      "id": 101,
+      "payment": {
+        "status": "held",
+        "trace": "example"
+      },
+      "notes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "debug": true
+}

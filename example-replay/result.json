@@ -1,0 +1,384 @@
+{
+  "schemaVersion" : 1,
+  "sourceFilename" : "failing.json",
+  "reducedFilename" : "reduced.json",
+  "original" : {
+    "bytes" : 3477,
+    "jsonNodes" : 513,
+    "sha256" : "656abe120dc1aaac07f8360af00dc771aa0e72f043c2862f1cb497357b0c7e2f"
+  },
+  "finalCandidate" : {
+    "bytes" : 8,
+    "jsonNodes" : 3,
+    "sha256" : "bc43467a0911a2879a4b7ac818bd82f1200f6f5b0660616dbf210ad11a4ab071"
+  },
+  "byteReductionPercent" : 99.7699165947656,
+  "signature" : {
+    "exit_code" : "23",
+    "exception_header" : "BatchConflictError sha256=bb9d25940f8070398f9b255c4ba22135227ae70c31f65d6e87d0a653afd595e7"
+  },
+  "configuredPolicy" : {
+    "repetitions" : 2,
+    "minimumMatches" : 2
+  },
+  "baseline" : {
+    "firstExecution" : 1,
+    "executions" : 2,
+    "minimumMatches" : 2,
+    "counts" : {
+      "SUCCESS" : 0,
+      "INCONCLUSIVE" : 0,
+      "TIMEOUT" : 0,
+      "TARGET_FAILURE" : 2,
+      "EXECUTION_ERROR" : 0,
+      "DIFFERENT_FAILURE" : 0
+    },
+    "inconclusive" : false,
+    "accepted" : true
+  },
+  "finalVerification" : {
+    "firstExecution" : 167,
+    "executions" : 2,
+    "minimumMatches" : 2,
+    "counts" : {
+      "SUCCESS" : 0,
+      "INCONCLUSIVE" : 0,
+      "TIMEOUT" : 0,
+      "TARGET_FAILURE" : 2,
+      "EXECUTION_ERROR" : 0,
+      "DIFFERENT_FAILURE" : 0
+    },
+    "inconclusive" : false,
+    "accepted" : true
+  },
+  "stop" : "FIXED_POINT",
+  "totalExecutions" : 168,
+  "candidateExecutions" : 164,
+  "executionBudget" : 5000,
+  "timeoutSeconds" : 15,
+  "durationMillis" : 6683,
+  "primitiveReduction" : true,
+  "acceptedReductions" : [ {
+    "parentId" : "656abe120dc1aaac07f8360af00dc771aa0e72f043c2862f1cb497357b0c7e2f",
+    "candidateId" : "be66c2867e103fa00c88539675e5cd95f52ec5e38d9038e6d3710539f6c0aec1",
+    "operation" : "Remove array entries [256,512) at $",
+    "bytes" : 915,
+    "evidence" : {
+      "firstExecution" : 7,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "be66c2867e103fa00c88539675e5cd95f52ec5e38d9038e6d3710539f6c0aec1",
+    "candidateId" : "b42e9edae303b0f95f704fed863974449c4ed735b42b336399e7081ff57844b5",
+    "operation" : "Remove array entries [64,128) at $",
+    "bytes" : 695,
+    "evidence" : {
+      "firstExecution" : 17,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "b42e9edae303b0f95f704fed863974449c4ed735b42b336399e7081ff57844b5",
+    "candidateId" : "09573cecd420db00cb6ced7b814e556b137c64d0518958baaa56bbd54f4fee86",
+    "operation" : "Remove array entries [48,96) at $",
+    "bytes" : 519,
+    "evidence" : {
+      "firstExecution" : 27,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "09573cecd420db00cb6ced7b814e556b137c64d0518958baaa56bbd54f4fee86",
+    "candidateId" : "bbf633a4f1970730d64f8d993bae2306dcd3facf9aa347d65d9fbb00defad7ad",
+    "operation" : "Remove array entries [36,72) at $",
+    "bytes" : 387,
+    "evidence" : {
+      "firstExecution" : 37,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "bbf633a4f1970730d64f8d993bae2306dcd3facf9aa347d65d9fbb00defad7ad",
+    "candidateId" : "83cf8530e60cafb15cb4c9f6ca06c6ad12f5f7ee97492af9812d87965fbd2467",
+    "operation" : "Remove array entries [27,54) at $",
+    "bytes" : 288,
+    "evidence" : {
+      "firstExecution" : 47,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "83cf8530e60cafb15cb4c9f6ca06c6ad12f5f7ee97492af9812d87965fbd2467",
+    "candidateId" : "594f659c10331e9da443a98007a33b20e38d57155f40d57784a2fcfb3b0894ee",
+    "operation" : "Remove array entries [20,40) at $",
+    "bytes" : 215,
+    "evidence" : {
+      "firstExecution" : 57,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "594f659c10331e9da443a98007a33b20e38d57155f40d57784a2fcfb3b0894ee",
+    "candidateId" : "d5731b3bf49457841bca0d5b48f4e69f43e0e76e049b8fb25188fa56d63ae8dc",
+    "operation" : "Remove array entries [0,15) at $",
+    "bytes" : 180,
+    "evidence" : {
+      "firstExecution" : 65,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "d5731b3bf49457841bca0d5b48f4e69f43e0e76e049b8fb25188fa56d63ae8dc",
+    "candidateId" : "988d78ca8aec10faeedcd4555ba7c9449b351361cba26d08fe87b24b88547d7f",
+    "operation" : "Remove array entries [23,46) at $",
+    "bytes" : 88,
+    "evidence" : {
+      "firstExecution" : 71,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "988d78ca8aec10faeedcd4555ba7c9449b351361cba26d08fe87b24b88547d7f",
+    "candidateId" : "b958c026520ab7d233b9ff30ed20f064722ea7ecf97936025451280057932a32",
+    "operation" : "Remove array entries [5,11) at $",
+    "bytes" : 64,
+    "evidence" : {
+      "firstExecution" : 81,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "b958c026520ab7d233b9ff30ed20f064722ea7ecf97936025451280057932a32",
+    "candidateId" : "fe71e43e5188c1ae9695466b0933dc026cce5c07a97edfbdc4c0cf86d7f585e2",
+    "operation" : "Remove array entries [4,8) at $",
+    "bytes" : 49,
+    "evidence" : {
+      "firstExecution" : 91,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "fe71e43e5188c1ae9695466b0933dc026cce5c07a97edfbdc4c0cf86d7f585e2",
+    "candidateId" : "06182330a117b6a67634733273886e73f89e86c011d6277b34da101ca194148f",
+    "operation" : "Remove array entries [3,6) at $",
+    "bytes" : 38,
+    "evidence" : {
+      "firstExecution" : 101,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "06182330a117b6a67634733273886e73f89e86c011d6277b34da101ca194148f",
+    "candidateId" : "ac86b7c58048ba9e4392d829ceecae3ae52b3ebbd3ed08aacf1a957146886e1c",
+    "operation" : "Remove array entries [0,2) at $",
+    "bytes" : 32,
+    "evidence" : {
+      "firstExecution" : 109,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "ac86b7c58048ba9e4392d829ceecae3ae52b3ebbd3ed08aacf1a957146886e1c",
+    "candidateId" : "02219f29f5486dc4e8157caecc511a37409ff0e807486adff62f61ae16221a76",
+    "operation" : "Remove array entries [2,4) at $",
+    "bytes" : 24,
+    "evidence" : {
+      "firstExecution" : 119,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "02219f29f5486dc4e8157caecc511a37409ff0e807486adff62f61ae16221a76",
+    "candidateId" : "1c93eaf9baec365697a4e77499ace5ff70f530b564ecfb45b503e97b3da0f325",
+    "operation" : "Remove array entries [1,3) at $",
+    "bytes" : 16,
+    "evidence" : {
+      "firstExecution" : 129,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "1c93eaf9baec365697a4e77499ace5ff70f530b564ecfb45b503e97b3da0f325",
+    "candidateId" : "4a19ab68605fc314e88e731e7bcb9649f47d7974b202b250eac311833fa75f51",
+    "operation" : "Remove array entries [1,2) at $",
+    "bytes" : 12,
+    "evidence" : {
+      "firstExecution" : 139,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  }, {
+    "parentId" : "4a19ab68605fc314e88e731e7bcb9649f47d7974b202b250eac311833fa75f51",
+    "candidateId" : "bc43467a0911a2879a4b7ac818bd82f1200f6f5b0660616dbf210ad11a4ab071",
+    "operation" : "Remove array entries [2,3) at $",
+    "bytes" : 8,
+    "evidence" : {
+      "firstExecution" : 151,
+      "executions" : 2,
+      "minimumMatches" : 2,
+      "counts" : {
+        "SUCCESS" : 0,
+        "INCONCLUSIVE" : 0,
+        "TIMEOUT" : 0,
+        "TARGET_FAILURE" : 2,
+        "EXECUTION_ERROR" : 0,
+        "DIFFERENT_FAILURE" : 0
+      },
+      "inconclusive" : false,
+      "accepted" : true
+    }
+  } ],
+  "reproductionCommand" : "'python3' '/Users/hemantmehta/Documents/failure-shrink/examples/basic-json/reproduce.py' '/Users/hemantmehta/Documents/failure-shrink/example-replay/reduced.json'",
+  "limitations" : [ "A fixed point describes the supported edits tested in the last pass. Global minimality is unproven.", "Budgets and inconclusive neighbors can end a run before local minimality is established.", "Repeated observations apply to this environment and sample. Flaky failures can change on replay.", "Each command ran in a fresh working directory. The final file was verified before publication.", "Captured output is capped at 65536 bytes per stream. Raw output and environment values are omitted." ]
+}

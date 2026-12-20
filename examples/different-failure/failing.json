@@ -1,0 +1,9 @@
+{
+  "format": "v2",
+  "events": [
+    "opened",
+    "replay",
+    "closed"
+  ],
+  "other": 42
+}

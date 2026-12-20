@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+project=$(CDPATH= cd -P "$(dirname "$0")/.." && pwd)
+jar="$project/failureshrink-cli/target/failure-shrink.jar"
+if [ ! -f "$jar" ]; then
+    echo "Build FailureShrink first with mvn package in $project" >&2
+    exit 2
+fi
+exec java -jar "$jar" "$@"

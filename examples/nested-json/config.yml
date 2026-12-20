@@ -1,0 +1,12 @@
+input: failing.json
+execution:
+  command: python3 reproduce.py {input}
+failure:
+  match:
+    exception_type: HoldError
+    message: order cannot settle
+verification:
+  repetitions: 2
+  minimum_matches: 2
+output:
+  directory: failure-shrink-output

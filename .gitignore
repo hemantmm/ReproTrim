@@ -1,0 +1,8 @@
+target/
+failure-shrink-output/
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+.DS_Store
