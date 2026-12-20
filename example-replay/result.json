@@ -379,6 +379,6 @@
       "accepted" : true
     }
   } ],
-  "reproductionCommand" : "'python3' '/Users/hemantmehta/Documents/failure-shrink/examples/basic-json/reproduce.py' '/Users/hemantmehta/Documents/failure-shrink/example-replay/reduced.json'",
+  "reproductionCommand" : "'python3' 'examples/basic-json/reproduce.py' 'example-replay/reduced.json'",
   "limitations" : [ "A fixed point describes the supported edits tested in the last pass. Global minimality is unproven.", "Budgets and inconclusive neighbors can end a run before local minimality is established.", "Repeated observations apply to this environment and sample. Flaky failures can change on replay.", "Each command ran in a fresh working directory. The final file was verified before publication.", "Captured output is capped at 65536 bytes per stream. Raw output and environment values are omitted." ]
 }

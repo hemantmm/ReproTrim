@@ -1,6 +1,6 @@
 # Reduction algorithm
 
-FailureShrink first snapshots and parses the original file, rejecting duplicate keys, multiple top-level values and malformed documents. The baseline command receives a private copy with the original bytes. The verifier fixes the failure signature and records the observed target count before any candidate generation.
+ReproTrim first snapshots and parses the original file, rejecting duplicate keys, multiple top-level values and malformed documents. The baseline command receives a private copy with the original bytes. The verifier fixes the failure signature and records the observed target count before any candidate generation.
 
 ## Search order
 

@@ -1,6 +1,6 @@
 # Architecture
 
-The Maven reactor builds a Java 21 core library and a Picocli application. The CLI owns YAML validation, command-line precedence, progress output and publication. The core has no dependency on Picocli or YAML.
+The ReproTrim Maven reactor builds the Java 21 library `reprotrim-core` and Picocli application `reprotrim-cli`. Both use the `dev.failureshrink` group ID and Java package namespace. The CLI owns YAML validation, command-line precedence, progress output and publication. The core has no dependency on Picocli or YAML.
 
 ```text
 RunCommand → ShrinkRun → ReductionEngine<JsonInput> ← JsonReducer

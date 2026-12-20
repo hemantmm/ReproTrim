@@ -21,14 +21,17 @@ jobs:
       - run: mvn -B -ntp clean verify
       - name: Verify the packaged example
         run: |
-          ./bin/failure-shrink run examples/basic-json/failing.json --test 'python3 examples/basic-json/reproduce.py {input}'
+          java -jar reprotrim-cli/target/reprotrim.jar --version | grep -E '^ReproTrim '
+          ./bin/reprotrim run --help | grep -F 'Usage: reprotrim run'
+          ./bin/reprotrim run examples/basic-json/failing.json --test 'python3 examples/basic-json/reproduce.py {input}'
           python3 - <<'PY'
           import json, pathlib, subprocess
-          directory = pathlib.Path("failure-shrink-output")
+          directory = pathlib.Path("reprotrim-output")
           reduced = directory / "reduced.json"
           assert json.loads(reduced.read_bytes()) == [17, 231]
           report = json.loads((directory / "result.json").read_bytes())
           assert report["finalVerification"]["accepted"]
+          assert (directory / "report.md").read_text().startswith("# ReproTrim reproduction report")
           replay = subprocess.run(["python3", "examples/basic-json/reproduce.py", reduced], capture_output=True)
           assert replay.returncode == 23
           assert replay.stderr.strip() == b"BatchConflictError: conflicting event IDs"

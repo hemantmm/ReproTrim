@@ -1,6 +1,6 @@
 # Configuration
 
-`failure-shrink run INPUT --test COMMAND` works with built-in defaults. Use `run --config FILE` for a repeatable project setup. CLI options override the corresponding YAML fields individually. Unknown keys, duplicate keys, trailing documents and invalid thresholds are errors.
+`reprotrim run INPUT --test COMMAND` works with built-in defaults. Use `run --config FILE` for a repeatable project setup. CLI options override the corresponding YAML fields individually. Unknown keys, duplicate keys, trailing documents and invalid thresholds are errors.
 
 ```yaml
 input: failing.json
@@ -20,7 +20,7 @@ verification:
   repetitions: 5
   minimum_matches: 4
 output:
-  directory: failure-shrink-output
+  directory: reprotrim-output
   filename: reduced.json
 ```
 
@@ -35,7 +35,7 @@ output:
 | `--no-primitives` | `reduction.primitives` | Primitive simplification enabled by default |
 | `--repetitions` | `verification.repetitions` | 2 trials for each baseline, candidate and final evaluation |
 | `--minimum-matches` | `verification.minimum_matches` | All repetitions by default, range 1 through repetitions |
-| `--output` | `output.directory` | New directory, default `failure-shrink-output` in the launch directory |
+| `--output` | `output.directory` | New directory, default `reprotrim-output` in the launch directory |
 | `--filename` | `output.filename` | `reduced.json`. Use a single filename distinct from the audit and report names |
 | `--verbose` | — | Show every invocation’s classification and reason |
 

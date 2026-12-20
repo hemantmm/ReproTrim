@@ -1,6 +1,17 @@
-# FailureShrink
+# ReproTrim
 
-FailureShrink turns a failing JSON fixture into a smaller file that still reproduces the failure you care about. Give it the fixture and a local test command. It checks the original, tries edits one at a time, and runs the command again on the file it will publish. Each accepted edit links to its execution evidence.
+ReproTrim turns a failing JSON fixture into a smaller file that still reproduces the same failure. Give it the fixture and a local test command. It checks the original, tries edits one at a time, and runs the command again on the file it will publish.
+
+## Current capabilities
+
+- Reduce JSON arrays and objects at any depth and optionally simplify primitive values.
+- Match failures by exception type, message, stack frame, exit code, or output patterns.
+- Repeat verification to account for intermittent failures.
+- Set a timeout per execution and a budget for the whole run.
+- Trace every accepted reduction to the test runs that verified it.
+- Save the reduced JSON with Markdown and JSON reports.
+
+See [open issues](https://github.com/hemantmm/ReproTrim/issues) for planned improvements, bugs, and feature requests.
 
 ## Build and run
 
@@ -8,7 +19,7 @@ Use JDK 21 and Maven 3.9+. The build tests and examples also use Python 3 on `PA
 
 ```sh
 mvn clean verify
-./bin/failure-shrink run examples/basic-json/failing.json \
+./bin/reprotrim run examples/basic-json/failing.json \
   --test 'python3 examples/basic-json/reproduce.py {input}'
 ```
 
@@ -23,21 +34,21 @@ The example starts with 512 event IDs. Its command exits 23 with `BatchConflictE
 The saved file was `[17,231]`, a **99.77% byte reduction**. The run used 168 executions including baseline and final verification. Inspect the published file or run the reproduction command directly.
 
 ```sh
-cat failure-shrink-output/reduced.json
-python3 examples/basic-json/reproduce.py failure-shrink-output/reduced.json
+cat reprotrim-output/reduced.json
+python3 examples/basic-json/reproduce.py reprotrim-output/reduced.json
 ```
 
-The second command should reproduce the diagnostic and exit 23. To run the reducer again, give `--output` a new directory. You can add the checkout’s `bin` directory to `PATH` or copy the standalone `failureshrink-cli/target/failure-shrink.jar` and invoke `java -jar failure-shrink.jar run ...`.
+The second command should reproduce the diagnostic and exit 23. To run the reducer again, give `--output` a new directory. You can add the checkout’s `bin` directory to `PATH` or copy the standalone `reprotrim-cli/target/reprotrim.jar` and invoke `java -jar reprotrim.jar run ...`.
 
 ## Your own fixture
 
 ```sh
-failure-shrink run failing.json --test 'node reproduce.js {input}'
-failure-shrink run failing.json --test 'node reproduce.js {input}' \
+reprotrim run failing.json --test 'node reproduce.js {input}'
+reprotrim run failing.json --test 'node reproduce.js {input}' \
   --stderr-regex 'order cannot settle' --repetitions 10 --minimum-matches 8 \
   --timeout 15 --max-executions 1000 --output order-repro
-failure-shrink run --config examples/nested-json/config.yml
-failure-shrink run --help
+reprotrim run --config examples/nested-json/config.yml
+reprotrim run --help
 ```
 
 Use a foreground command that takes a file path, exits zero on success, and emits a stable diagnostic on failure. Each invocation starts in a new temporary directory. Existing file arguments such as `reproduce.js` resolve against the launch directory or the configuration file’s directory. A project that needs relative resources can use a wrapper script to locate them. The wrapper must propagate the test’s exit status.
@@ -62,7 +73,7 @@ A completed fixed-point pass gives an observed **1-minimal result for the suppor
 
 ## Running local commands
 
-The child process inherits your environment and user permissions. A temporary working directory isolates per-test files but provides no security sandbox. Use trusted commands and configurations. FailureShrink invokes an argument vector directly. Shell features require an explicit shell or wrapper script.
+The child process inherits your environment and user permissions. A temporary working directory isolates per-test files but provides no security sandbox. Use trusted commands and configurations. ReproTrim invokes an argument vector directly. Shell features require an explicit shell or wrapper script.
 
 The tool keeps command output in memory up to 64 KiB per stream and omits it from reports. Reports identify message patterns by digest, retain the executable and script path, and replace arbitrary command operands with variables for replay. The reduced input itself contains the surviving fixture values. Review that file and local paths before sharing results.
 

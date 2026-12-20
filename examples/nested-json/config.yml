@@ -9,4 +9,4 @@ verification:
   repetitions: 2
   minimum_matches: 2
 output:
-  directory: failure-shrink-output
+  directory: reprotrim-output

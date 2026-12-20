@@ -1,4 +1,4 @@
-# FailureShrink reproduction report
+# ReproTrim reproduction report
 
 Final verification **passed** (2/2 matches, required 2).
 
@@ -29,9 +29,9 @@ Stop reason `FIXED_POINT`. 164 candidate executions, 168 total of 5000 allowed. 
 
 ## Reproduce
 
-Run this command in a fresh working directory with the same environment. Supply any indicated argument variables from the original invocation.
+Run this command from the repository root.
 
-    'python3' '/Users/hemantmehta/Documents/failure-shrink/examples/basic-json/reproduce.py' '/Users/hemantmehta/Documents/failure-shrink/example-replay/reduced.json'
+    'python3' 'examples/basic-json/reproduce.py' 'example-replay/reduced.json'
 
 ## Limits
 
